@@ -204,6 +204,7 @@ def play_session(leaderboard):
         points = calc_score(difficulty, wrong, hints_used, won)
         update_leaderboard(leaderboard, name, points)
         print("Points this round:", points)
+        show_leaderboard(leaderboard)    # הצגת הלוח אוטומטית אחרי כל סיבוב
 
         difficulty = next_difficulty(difficulty, won)
 
