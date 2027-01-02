@@ -45,7 +45,7 @@ def ask_name():
     while True:
         name = input("Your name: ").strip()
         if name != "":
-            return name.capitalize()
+            return name.title()
         print("The name cannot be empty.")
 
 
