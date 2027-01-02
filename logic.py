@@ -130,12 +130,11 @@ def calc_score(difficulty, wrong, hints_used, won):
             הנוסחה: difficulty*10 + (MAX_WRONG - wrong)*5 - hints_used*HINT_PENALTY
     משנה: כלום.
     """
-    if not won:
-        return 0
-    score = difficulty * 10 + (MAX_WRONG - wrong) * 5 - hints_used * HINT_PENALTY  # 10 לכל רמה + 5 לכל טעות שלא נוצלה - 10 לכל רמז
-    if score < 0:
-        score = 0
-    return score
+    if won:
+        score = difficulty * 10 + (MAX_WRONG - wrong) * 5 - hints_used * HINT_PENALTY  # 10 לכל רמה + 5 לכל טעות שלא נוצלה - 10 לכל רמז
+        return max(0, score)
+    return 0
+
 
 
 def next_difficulty(current, won):
