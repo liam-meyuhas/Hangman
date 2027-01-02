@@ -1,9 +1,9 @@
 """
 Project: Hangman Plus (איש תלוי)
-Submitted by: [Name 1], [Name 2]
+Submitted by: ליאם מיוחס, ספיר מועלם
 How to run: Python 3 only, no extra libraries.
   VS Code: open the folder and run `python main.py` in the terminal.
-Environment we worked in: [VS Code / Colab]
+Environment we worked in: VS Code
 
 main.py - נקודת הכניסה של המשחק: מריץ את הבדיקות ואז את התפריט הראשי.
 
@@ -38,6 +38,7 @@ def main():
 
         if choice == "1":
             play_session(leaderboard)
+            show_leaderboard(leaderboard)    # הצגת הלוח אוטומטית בסיום המשחק
         elif choice == "2":
             show_leaderboard(leaderboard)
         elif choice == "3":
