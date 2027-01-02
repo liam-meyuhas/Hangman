@@ -1,4 +1,4 @@
-# Hangman Plus
+# Hangman
 
 Course project: a Hangman game in Python.
 
