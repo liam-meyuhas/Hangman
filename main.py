@@ -35,7 +35,6 @@ def main():
 
         if choice == "1":
             play_session(leaderboard)
-            show_leaderboard(leaderboard)    # הצגת הלוח אוטומטית בסיום המשחק
         elif choice == "2":
             show_leaderboard(leaderboard)
         elif choice == "3":
