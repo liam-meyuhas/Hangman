@@ -56,13 +56,13 @@ def ask_category(categories):
     מחזירה: שם הקטגוריה שנבחרה.
     """
     print("\nCategories:")
-    numbers = []
+    category_numbers = []
     for i in range(len(categories)):
         number = str(i + 1)
         print(number + ". " + categories[i])
-        numbers.append(number)
+        category_numbers.append(number)
 
-    choice = ask_choice("Choose a category number: ", numbers)
+    choice = ask_choice("Choose a category number: ", category_numbers)
     return categories[int(choice) - 1]
 
 
@@ -175,7 +175,7 @@ def choose_word(category, difficulty, used_words):
     # כל המילים ברמה כבר הופיעו - בוחרים מכולן מחדש, חוץ מהמילה האחרונה
     if len(available) == 0:
         for word in candidates:
-            if len(used_words) == 0 or word != used_words[-1]:
+            if word != used_words[-1]:
                 available.append(word)
     return random.choice(available)
 
