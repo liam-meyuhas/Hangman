@@ -1,5 +1,5 @@
 """
-Project: Hangman Plus (איש תלוי)
+Project: Hangman (איש תלוי)
 Submitted by: ליאם מיוחס, ספיר מועלם
 How to run: Python 3 only, no extra libraries.
   VS Code: open the folder and run `python main.py` in the terminal.
@@ -24,7 +24,7 @@ def main():
     # טבלת השיאים מתחילה ריקה. כל שורה היא [שם, סך נקודות, מספר משחקים]
     leaderboard = []
 
-    print("Welcome to Hangman Plus!")
+    print("Welcome to Hangman!")
     while True:
         print("\n===== MENU =====")
         print("1. Play")
