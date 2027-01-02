@@ -15,17 +15,14 @@ main.py - נקודת הכניסה של המשחק: מריץ את הבדיקות 
   main.py  - התפריט הראשי
 """
 
-from data import START_LEADERBOARD
 from tests import run_tests
 from ui import ask_choice, show_leaderboard, show_rules, play_session
 
 
 def main():
     """התפריט הראשי של המשחק. רץ עד שהשחקן בוחר לצאת."""
-    # העתקה של טבלת ההתחלה, כדי שהמשחק לא ישנה את הנתונים ב-data.py
+    # טבלת השיאים מתחילה ריקה. כל שורה היא [שם, סך נקודות, מספר משחקים]
     leaderboard = []
-    for row in START_LEADERBOARD:
-        leaderboard.append([row[0], row[1], row[2]])
 
     print("Welcome to Hangman Plus!")
     while True:
