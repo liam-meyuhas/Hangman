@@ -175,7 +175,7 @@ def choose_word(category, difficulty, used_words):
     # כל המילים ברמה כבר הופיעו - בוחרים מכולן מחדש, חוץ מהמילה האחרונה
     if len(available) == 0:
         for word in candidates:
-            if len(used_words) == 0 or word != used_words[-1]:
+            if word != used_words[-1]:
                 available.append(word)
     return random.choice(available)
 
